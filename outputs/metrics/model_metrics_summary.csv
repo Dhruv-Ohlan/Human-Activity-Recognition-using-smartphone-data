@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-score
+Logistic Regression,0.9549,0.958,0.9536,0.9548
+Random Forest,0.9267,0.9276,0.924,0.9251
+SVM,0.9518,0.9525,0.9504,0.9511
+KNN,0.8836,0.8917,0.8785,0.8805
+Decision Tree,0.8622,0.8625,0.8587,0.8595
